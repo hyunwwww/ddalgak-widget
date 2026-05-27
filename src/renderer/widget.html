@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:" />
+  <link rel="stylesheet" href="widget.css" />
+</head>
+<body>
+  <div class="widget" id="widget">
+    <div class="topbar" id="topbar">
+      <span class="brand">Ddalgak</span>
+      <div class="spacer"></div>
+      <button class="icon-btn ghost" id="closeBtn" title="Hide (reopen from tray)">&times;</button>
+      <button class="icon-btn accent" id="newBtn" title="New memo">N</button>
+    </div>
+    <div class="strip-wrap">
+      <button class="nav nav-left" id="navLeft" title="Scroll left">&lsaquo;</button>
+      <div class="strip" id="strip"></div>
+      <button class="nav nav-right" id="navRight" title="Scroll right">&rsaquo;</button>
+    </div>
+    <div class="resize-handle left" id="resizeLeft"></div>
+    <div class="resize-handle right" id="resizeRight"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="widget.js"></script>
+</body>
+</html>

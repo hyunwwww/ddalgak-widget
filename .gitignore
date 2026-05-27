@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs / temp
+*.log
+*.tmp
+*.tmp-*
+*.corrupt-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tooling / session state
+.claude/
+
+# Stray screenshots at repo root
+/*.png

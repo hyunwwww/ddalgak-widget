@@ -1,0 +1,46 @@
+{
+  "name": "ddalgak-widget",
+  "version": "1.0.0",
+  "description": "Ddalgak — a clean, interactive desktop clipboard-snippet widget.",
+  "author": "ddalgak",
+  "license": "MIT",
+  "main": "src/main/main.js",
+  "scripts": {
+    "icon": "node scripts/generate-icon.js",
+    "test": "node tests/e2e.js",
+    "start": "electron .",
+    "pack": "npm run icon && electron-builder --dir",
+    "dist": "npm run icon && electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "playwright": "^1.60.0"
+  },
+  "build": {
+    "appId": "com.ddalgak.widget",
+    "productName": "Ddalgak Widget",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "build/icon.*"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Ddalgak Widget"
+    }
+  }
+}
